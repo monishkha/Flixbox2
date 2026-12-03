@@ -1,0 +1,8 @@
+{
+  "name": "Flixbox OTT Shimmer Studio",
+  "description": "Multi-OTT streaming interface and pixel-matched shimmer skeleton system across NexaMovix, Netflix, Prime Video, JioHotstar, ZEE5, Apple TV+, SonyLIV, Discovery+, aha, and Live TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
